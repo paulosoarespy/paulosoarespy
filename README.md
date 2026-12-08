@@ -9,10 +9,6 @@ Graduando em Inteligência Artificial (UFTM). Desenvolvo aplicações com LLMs, 
 - **[TwoDo](https://github.com/paulosoarespy/twodo)**: PWA em Next.js e Supabase, com arquitetura e decisões documentadas.
 - **[InochiOS](https://github.com/paulosoarespy/inochi-os)**: sistema pessoal de produtividade em React, TypeScript e Supabase, desenvolvido com Claude Code.
 
-### Stack
-
-Python · TypeScript · React · FastAPI · Supabase · Claude API
-
 ### Foco atual
 
 Aprofundar em aplicações de IA, agentes e Python, e acelerar o desenvolvimento de produtos com IA.
