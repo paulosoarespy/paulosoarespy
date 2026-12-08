@@ -15,9 +15,6 @@ Python · TypeScript · React · FastAPI · Supabase · Claude API
 
 ### Foco atual
 
-- Aprofundar o entendimento sobre aplicações de IA e agentes de IA
-- Criar apps e produtos com IA
-- Acelerar o desenvolvimento de produtos usando IA
-- Aprofundar em Python
+Aprofundar em aplicações de IA, agentes e Python, e acelerar o desenvolvimento de produtos com IA.
 
-[LinkedIn](https://www.linkedin.com/in/paulosoarespy/) · [Portfólio](https://paulosoares.design)
+[LinkedIn](https://www.linkedin.com/in/paulosoarespy/)
